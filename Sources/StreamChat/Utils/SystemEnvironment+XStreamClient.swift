@@ -46,7 +46,7 @@ extension SystemEnvironment {
     }
 
     #if os(macOS)
-    private static var macModelIdentifier: String = {
+    private static let macModelIdentifier: String = {
         let service = IOServiceGetMatchingService(kIOMasterPortDefault, IOServiceMatching("IOPlatformExpertDevice"))
         var model = "MacOS device"
 

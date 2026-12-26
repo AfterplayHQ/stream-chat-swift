@@ -2,6 +2,9 @@
 // Copyright © 2026 Stream.io Inc. All rights reserved.
 //
 
+#if os(macOS)
+import AppKit
+#endif
 import CoreData
 
 /// This enum describes the changes of the given collections of items.

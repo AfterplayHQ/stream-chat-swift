@@ -342,6 +342,7 @@ final class AudioSessionConfiguratorError: ClientError, @unchecked Sendable {
 
 // MARK: -
 
+#if !os(macOS) || targetEnvironment(macCatalyst)
 extension AVAudioSession.CategoryOptions {
     static var allowBluetoothDevice: AVAudioSession.CategoryOptions {
         #if os(tvOS)
@@ -354,3 +355,4 @@ extension AVAudioSession.CategoryOptions {
         #endif
     }
 }
+#endif
